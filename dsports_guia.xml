@@ -52,92 +52,173 @@
     <display-name>DTVSHD</display-name>
     <icon src="https://d1oq4398v5395a.cloudfront.net/Thumbnail.ashx?image=LOGOS/canales/AR/1618.png&amp;width=143&amp;height=148" />
   </channel>
-  <programme start="20261225123000 +0000" stop="20261225133000 +0000" channel="dsports_plus.ar">
-    <title>Lo mejor de Dsports Fight: Anuario</title>
-    <category>Special</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225133000 +0000" stop="20261225160000 +0000" channel="dsports_plus.ar">
-    <title>Final: Estados Unidos vs. Polonia</title>
-    <category>Series</category>
-    <category>Volleyball</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010075160253/images/IMG-8D3C8246-E7BD-4E71-B09F-D523BE8274BA.jpeg" />
-  </programme>
-  <programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="dsports_plus.ar">
-    <title>Agostina Hein</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="dsports_plus.ar">
-    <title>Especial Montoya</title>
-    <category>Special</category>
-    <category>Bicycle</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010721130000/images/IMG-04AEB16E-DE28-4497-A86B-C4F0265DB9F2.jpeg" />
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225190000 +0000" channel="dsports_plus.ar">
-    <title>Supercoppa, Finale</title>
-    <category>Series</category>
-    <category>Volleyball</category>
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225213000 +0000" channel="dsports_plus.ar">
-    <title>Final: Turquía vs. Brasil</title>
-    <category>Series</category>
-    <category>Volleyball</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010235270240/images/IMG-0C1D2579-2729-48B4-A6CC-0FD0A3BA43F9.jpeg" />
-  </programme>
-  <programme start="20261225213000 +0000" stop="20261225233000 +0000" channel="dsports_plus.ar">
-    <title>Il Lombardía</title>
-    <category>Series</category>
-    <category>Bicycle</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010299020121/images/IMG-D0F0677B-20D0-40C4-ABEF-B0AADF2FDFAA.jpeg" />
-  </programme>
-  <programme start="20261225233000 +0000" stop="20261226013000 +0000" channel="dsports_plus.ar">
-    <title>Dubai Basketball vs. Panathinaikos Aktor</title>
-    <category>Series</category>
-    <category>Basketball</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010026530655/images/IMG-5E7D3348-F72F-4166-AF51-3C4DD2202EB0.jpeg" />
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226030000 +0000" channel="dsports_plus.ar">
-    <title>Especial Mundial, parte 1</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226040000 +0000" channel="dsports_plus.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="dsports_plus.ar">
-    <title>Manu Ginóbili</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226070000 +0000" channel="dsports_plus.ar">
-    <title>Power Slap 27: Qatar</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226070000 +0000" stop="20261226090000 +0000" channel="dsports_plus.ar">
-    <title>ONE Friday Fights 182</title>
+  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
     <category>Sports</category>
-    <category>Martial Arts</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010714440000/images/IMG-BACBE975-0F72-4C7F-89BA-0D769B4302D8.jpeg" />
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="dsports_plus.ar">
-    <title>Whistler</title>
-    <category>Series</category>
-    <category>Bicycle</category>
+  <programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226093000 +0000" stop="20261226103000 +0000" channel="dsports_plus.ar">
-    <title>Artic Race of Norway</title>
-    <category>Series</category>
-    <category>Bicycle</category>
+  <programme start="20261229000000 +0000" stop="20261229030000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226103000 +0000" stop="20261226120000 +0000" channel="dsports_plus.ar">
-    <title>Challenge Ciclista a Mallorca: Trofeo Ses Salines - Colonia Sant Jordi</title>
-    <category>Series</category>
-    <category>Bicycle</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010458930043/images/IMG-EDF7637F-2195-4BAC-8EA6-25A87EEDD9BE.jpeg" />
+  <programme start="20261226180000 +0000" stop="20261226210000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228090000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261229150000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227030000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229210000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227120000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227060000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261226150000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228180000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227090000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261229000000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261228000000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261228090000 +0000" stop="20261228120000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228150000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229060000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228210000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227180000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261228030000 +0000" stop="20261228060000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227150000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261230000000 +0000" channel="dsports_plus.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261226120000 +0000" stop="20261226133000 +0000" channel="dsports_plus.ar">
     <title>Challenge Ciclista a Mallorca: Trofeo Serra de Tramuntana</title>
@@ -170,7 +251,7 @@
   <programme start="20261226213000 +0000" stop="20261226233000 +0000" channel="dsports_plus.ar">
     <title>Lake Placid</title>
     <category>Series</category>
-    <category>Bicycle</category>
+    <category>Motorcycle</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010603030016/images/IMG-6BE502CA-177F-42AB-983A-37FC0C5C0B92.jpeg" />
   </programme>
   <programme start="20261226233000 +0000" stop="20261227000000 +0000" channel="dsports_plus.ar">
@@ -199,7 +280,7 @@
   <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="dsports_plus.ar">
     <title>Valentina Roa</title>
     <category>Special</category>
-    <category>Bicycle</category>
+    <category>Motorcycle</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010704410000/images/IMG-3BDA7102-9025-4F2B-A137-71B3678FF5F6.jpeg" />
   </programme>
   <programme start="20261227050000 +0000" stop="20261227080000 +0000" channel="dsports_plus.ar">
@@ -265,7 +346,7 @@
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="dsports_plus.ar">
     <title>Especial Montoya</title>
     <category>Special</category>
-    <category>Bicycle</category>
+    <category>Motorcycle</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010721130000/images/IMG-04AEB16E-DE28-4497-A86B-C4F0265DB9F2.jpeg" />
   </programme>
   <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="dsports_plus.ar">
@@ -337,15 +418,15 @@
     <category>Basketball</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010617310079/images/IMG-AC91879B-F4E0-4922-AC51-F0D97C1AEF62.jpeg" />
   </programme>
-  <programme start="20261228213000 +0000" stop="20261228233000 +0000" channel="dsports_plus.ar">
-    <title>Volta ao Algarve: Etapa 2</title>
-    <category>Series</category>
-    <category>Bicycle</category>
-  </programme>
   <programme start="20261228190000 +0000" stop="20261228213000 +0000" channel="dsports_plus.ar">
     <title>Supercoppa, Finale</title>
     <category>Series</category>
     <category>Volleyball</category>
+  </programme>
+  <programme start="20261228213000 +0000" stop="20261228233000 +0000" channel="dsports_plus.ar">
+    <title>Volta ao Algarve: Etapa 2</title>
+    <category>Series</category>
+    <category>Bicycle</category>
   </programme>
   <programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="dsports_plus.ar">
     <title>Copa Davis Final 8</title>
@@ -353,256 +434,124 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010471460000/images/IMG-61397A3C-C983-407A-BC8B-DAA2EF6E2662.jpeg" />
   </programme>
-  <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="dsports.ar">
-    <title>Rodolfo Arruabarrena</title>
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="dsports_plus.ar">
+    <title>Ceremonia de clausura</title>
     <category>Series</category>
-    <category>Documentary</category>
+    <category>default</category>
   </programme>
-  <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="dsports.ar">
-    <title>Rodolfo Arruabarrena</title>
+  <programme start="20261229020000 +0000" stop="20261229023000 +0000" channel="dsports_plus.ar">
+    <title>Manu Ginóbili</title>
     <category>Series</category>
-    <category>Documentary</category>
+    <category>Talk</category>
   </programme>
-  <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="dsports.ar">
-    <title>Rodolfo Arruabarrena</title>
+  <programme start="20261229023000 +0000" stop="20261229040000 +0000" channel="dsports_plus.ar">
+    <title>Especial Mundial, parte 2</title>
     <category>Series</category>
-    <category>Documentary</category>
+    <category>Soccer</category>
   </programme>
-  <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="dsports.ar">
-    <title>Rodolfo Arruabarrena</title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="dsports.ar">
+  <programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="dsports_plus.ar">
     <title>Agostina Hein</title>
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="dsports.ar">
-    <title>Agostina Hein</title>
+  <programme start="20261229043000 +0000" stop="20261229063000 +0000" channel="dsports_plus.ar">
+    <title>Power Slap 27: Qatar</title>
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="dsports.ar">
-    <title>Inglaterra vs. Argentina</title>
+  <programme start="20261229063000 +0000" stop="20261229090000 +0000" channel="dsports_plus.ar">
+    <title>Power Slap 28: Riad</title>
     <category>Series</category>
-    <category>Soccer</category>
+    <category>default</category>
   </programme>
-  <programme start="20261225213000 +0000" stop="20261225230000 +0000" channel="dsports.ar">
-    <title>Especial Mundial, parte 1</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
+  <programme start="20261229090000 +0000" stop="20261229093000 +0000" channel="dsports_plus.ar">
+    <title>Nairo Quintana</title>
+    <category>Special</category>
     <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010701490000/images/IMG-945A823B-63B1-468B-BA54-EF042282193B.jpeg" />
   </programme>
-  <programme start="20261225140000 +0000" stop="20261225163000 +0000" channel="dsports.ar">
-    <title>Atlético Mineiro vs. Boca Juniors</title>
+  <programme start="20261229093000 +0000" stop="20261229103000 +0000" channel="dsports_plus.ar">
+    <title>Paris: Nice 2026</title>
+    <category>Series</category>
+    <category>Bicycle</category>
+  </programme>
+  <programme start="20261229103000 +0000" stop="20261229120000 +0000" channel="dsports_plus.ar">
+    <title>Figueira Champions Classic</title>
+    <category>Series</category>
+    <category>Bicycle</category>
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="dsports_plus.ar">
+    <title>Giro de los Abruzzos</title>
+    <category>Series</category>
+    <category>Bicycle</category>
+  </programme>
+  <programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="dsports_plus.ar">
+    <title>Especial Montoya</title>
+    <category>Special</category>
+    <category>Motorcycle</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010721130000/images/IMG-04AEB16E-DE28-4497-A86B-C4F0265DB9F2.jpeg" />
+  </programme>
+  <programme start="20261229133000 +0000" stop="20261229160000 +0000" channel="dsports_plus.ar">
+    <title>Final: Turquía vs. Brasil</title>
+    <category>Series</category>
+    <category>Volleyball</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010235270240/images/IMG-0C1D2579-2729-48B4-A6CC-0FD0A3BA43F9.jpeg" />
+  </programme>
+  <programme start="20261229160000 +0000" stop="20261229161500 +0000" channel="dsports_plus.ar">
+    <title>Emil Audero</title>
     <category>Series</category>
     <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010017601213/images/IMG-B84AF3F5-C7D6-49E5-8C73-A0D0F21FAA0E.jpeg" />
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="dsports.ar">
-    <title>Inglaterra vs. Argentina</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Suiza</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Egipto</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="dsports.ar">
-    <title>Agostina Hein</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="dsports.ar">
-    <title>La despedida de Messi</title>
+  <programme start="20261229203000 +0000" stop="20261229213000 +0000" channel="dsports_plus.ar">
+    <title>Lo mejor de Dsports Fight: Anuario</title>
     <category>Special</category>
     <category>default</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
   </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Egipto</title>
+  <programme start="20261229213000 +0000" stop="20261229233000 +0000" channel="dsports_plus.ar">
+    <title>Etapa 11</title>
     <category>Series</category>
-    <category>default</category>
+    <category>Bicycle</category>
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="dsports.ar">
-    <title>Inglaterra vs. Argentina</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261225140000 +0000" stop="20261225163000 +0000" channel="dsports.ar">
-    <title>Atlético Mineiro vs. Boca Juniors</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010017601213/images/IMG-B84AF3F5-C7D6-49E5-8C73-A0D0F21FAA0E.jpeg" />
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Suiza</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Suiza</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225213000 +0000" stop="20261225230000 +0000" channel="dsports.ar">
-    <title>Especial Mundial, parte 1</title>
+  <programme start="20261229171500 +0000" stop="20261229174000 +0000" channel="dsports_plus.ar">
+    <title>Euroleague: Final Olympiacos vs. Real Madrid</title>
     <category>Series</category>
     <category>Soccer</category>
   </programme>
-  <programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
+  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="dsports_plus.ar">
+    <title>Anuario 2026</title>
     <category>Series</category>
     <category>Talk</category>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Cabo Verde</title>
+  <programme start="20261229174000 +0000" stop="20261229194500 +0000" channel="dsports_plus.ar">
+    <title>Fenerbahçe Tarfin vs. Panathinaikos Aktor</title>
     <category>Series</category>
-    <category>default</category>
+    <category>Basketball</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010026530657/images/IMG-74F43AA1-D6B2-4711-B464-03071ADC2D76.jpeg" />
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Cabo Verde</title>
-    <category>Series</category>
-    <category>default</category>
+  <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="dsports_plus.ar">
+    <title>2026 La Vuelta Highlights</title>
+    <category>Sports</category>
+    <category>Bicycle</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010687350000/images/IMG-58D3BC1E-1AAF-46BE-8587-2BD0B3E45AE0.jpeg" />
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
+  <programme start="20261229164500 +0000" stop="20261229171500 +0000" channel="dsports_plus.ar">
+    <title>Manu Ginóbili</title>
     <category>Series</category>
     <category>Talk</category>
   </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Egipto</title>
+  <programme start="20261229194500 +0000" stop="20261229200000 +0000" channel="dsports_plus.ar">
+    <title>Simplemente Diego: Maradona DT De Mandiyú</title>
     <category>Series</category>
-    <category>default</category>
+    <category>Documentary</category>
   </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="dsports.ar">
-    <title>Supercopa de Italia: Inter vs. Lazio</title>
+  <programme start="20261229161500 +0000" stop="20261229164500 +0000" channel="dsports_plus.ar">
+    <title>Copa Davis Final 8</title>
     <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="dsports.ar">
-    <title>La despedida de Messi</title>
     <category>Special</category>
-    <category>default</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010471460000/images/IMG-61397A3C-C983-407A-BC8B-DAA2EF6E2662.jpeg" />
   </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="dsports.ar">
-    <title>Supercopa de Italia: Inter vs. Lazio</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Suiza</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="dsports.ar">
-    <title>Inglaterra vs. Argentina</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="dsports.ar">
-    <title>La despedida de Messi</title>
-    <category>Special</category>
-    <category>default</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
-  </programme>
-  <programme start="20261225140000 +0000" stop="20261225163000 +0000" channel="dsports.ar">
-    <title>Atlético Mineiro vs. Boca Juniors</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010017601213/images/IMG-B84AF3F5-C7D6-49E5-8C73-A0D0F21FAA0E.jpeg" />
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="dsports.ar">
-    <title>Supercopa de Italia: Inter vs. Lazio</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Egipto</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="dsports.ar">
-    <title>Agostina Hein</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225213000 +0000" stop="20261225230000 +0000" channel="dsports.ar">
-    <title>Especial Mundial, parte 1</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Cabo Verde</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Argentina vs. Cabo Verde</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225140000 +0000" stop="20261225163000 +0000" channel="dsports.ar">
-    <title>Atlético Mineiro vs. Boca Juniors</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010017601213/images/IMG-B84AF3F5-C7D6-49E5-8C73-A0D0F21FAA0E.jpeg" />
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="dsports.ar">
-    <title>La despedida de Messi</title>
-    <category>Special</category>
-    <category>default</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="dsports.ar">
-    <title>Supercopa de Italia: Inter vs. Lazio</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225213000 +0000" stop="20261225230000 +0000" channel="dsports.ar">
-    <title>Especial Mundial, parte 1</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="dsports.ar">
-    <title>Supercopa de Italia: Inter vs. Lazio</title>
+  <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="dsports.ar">
+    <title>CONMEBOL Sudamericana: Recoleta vs. Boca Juniors</title>
     <category>Series</category>
     <category>default</category>
   </programme>
@@ -611,20 +560,10 @@
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226053000 +0000" channel="dsports.ar">
-    <title>Todos los goles</title>
+  <programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="dsports.ar">
+    <title>CONMEBOL Sudamericana: O'higgins vs. Boca Juniors</title>
     <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="dsports.ar">
-    <title>Especial Mundial</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
+    <category>default</category>
   </programme>
   <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="dsports.ar">
     <title>CONMEBOL Sudamericana: Boca Juniors vs. Recoleta</title>
@@ -641,16 +580,35 @@
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261226070000 +0000" stop="20261226090000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
+  <programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="dsports.ar">
+    <title>CONMEBOL Sudamericana: Boca Juniors vs. O'higgins</title>
     <category>Series</category>
-    <category>Talk</category>
+    <category>default</category>
   </programme>
-  <programme start="20261226110000 +0000" stop="20261226133000 +0000" channel="dsports.ar">
-    <title>Inter de Milán vs. Lazio</title>
+  <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="dsports.ar">
+    <title>CONMEBOL Sudamericana: Recoleta vs. Boca Juniors</title>
     <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
+    <category>default</category>
+  </programme>
+  <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="dsports.ar">
+    <title>CONMEBOL Sudamericana: Boca Juniors vs. Recoleta</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="dsports.ar">
+    <title>CONMEBOL Sudamericana: O'higgins vs. Boca Juniors</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="dsports.ar">
+    <title>CONMEBOL Sudamericana: Recoleta vs. Boca Juniors</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="dsports.ar">
+    <title>CONMEBOL Sudamericana: Boca Juniors vs. Recoleta</title>
+    <category>Series</category>
+    <category>default</category>
   </programme>
   <programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="dsports.ar">
     <title>CONMEBOL Sudamericana: Boca Juniors vs. O'higgins</title>
@@ -662,143 +620,10 @@
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="dsports.ar">
-    <title>CONMEBOL Sudamericana: O'higgins vs. Boca Juniors</title>
+  <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="dsports.ar">
+    <title>CONMEBOL Sudamericana: Recoleta vs. Boca Juniors</title>
     <category>Series</category>
     <category>default</category>
-  </programme>
-  <programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="dsports.ar">
-    <title>CONMEBOL Sudamericana: O'higgins vs. Boca Juniors</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226110000 +0000" stop="20261226133000 +0000" channel="dsports.ar">
-    <title>Inter de Milán vs. Lazio</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="dsports.ar">
-    <title>Supercopa de Italia: Inter vs. Lazio</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="dsports.ar">
-    <title>Supercopa de Italia: Inter vs. Lazio</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="dsports.ar">
-    <title>Especial Mundial</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226070000 +0000" stop="20261226090000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="dsports.ar">
-    <title>Especial Mundial</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="dsports.ar">
-    <title>CONMEBOL Sudamericana: Boca Juniors vs. Recoleta</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="dsports.ar">
-    <title>Supercopa de Italia: Inter vs. Lazio</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226110000 +0000" stop="20261226133000 +0000" channel="dsports.ar">
-    <title>Inter de Milán vs. Lazio</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226053000 +0000" channel="dsports.ar">
-    <title>Todos los goles</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="dsports.ar">
-    <title>CONMEBOL Sudamericana: Boca Juniors vs. O'higgins</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226070000 +0000" stop="20261226090000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226053000 +0000" channel="dsports.ar">
-    <title>Todos los goles</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226053000 +0000" channel="dsports.ar">
-    <title>Todos los goles</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226070000 +0000" stop="20261226090000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="dsports.ar">
-    <title>CONMEBOL Sudamericana: Boca Juniors vs. Recoleta</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="dsports.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="dsports.ar">
-    <title>Especial Mundial</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261226110000 +0000" stop="20261226133000 +0000" channel="dsports.ar">
-    <title>Inter de Milán vs. Lazio</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
   </programme>
   <programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="dsports.ar">
     <title>CONMEBOL Sudamericana: Boca Juniors vs. O'higgins</title>
@@ -836,6 +661,11 @@
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
   </programme>
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="dsports.ar">
+    <title>Messi: Especial goles 2026</title>
+    <category>Special</category>
+    <category>default</category>
+  </programme>
   <programme start="20261226170000 +0000" stop="20261226173000 +0000" channel="dsports.ar">
     <title>CONMEBOL Sudamericana: Vasco Da Gama vs. Boca Juniors</title>
     <category>Series</category>
@@ -853,6 +683,11 @@
     <category>Soccer</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010017601213/images/IMG-B84AF3F5-C7D6-49E5-8C73-A0D0F21FAA0E.jpeg" />
   </programme>
+  <programme start="20261227033000 +0000" stop="20261227053000 +0000" channel="dsports.ar">
+    <title>Inglaterra vs. Argentina</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
   <programme start="20261226170000 +0000" stop="20261226173000 +0000" channel="dsports.ar">
     <title>CONMEBOL Sudamericana: Vasco Da Gama vs. Boca Juniors</title>
     <category>Series</category>
@@ -863,11 +698,6 @@
     <category>Series</category>
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="dsports.ar">
-    <title>CONMEBOL Sudamericana: Recoleta vs. Boca Juniors</title>
-    <category>Series</category>
-    <category>default</category>
   </programme>
   <programme start="20261226160000 +0000" stop="20261226163000 +0000" channel="dsports.ar">
     <title>CONMEBOL Sudamericana: São Paulo vs. Boca Juniors</title>
@@ -890,11 +720,6 @@
     <category>Special</category>
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010716230000/images/IMG-C08E4A79-C749-433E-872C-47ED843554E9.jpeg" />
-  </programme>
-  <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="dsports.ar">
-    <title>CONMEBOL Sudamericana: Recoleta vs. Boca Juniors</title>
-    <category>Series</category>
-    <category>default</category>
   </programme>
   <programme start="20261226153000 +0000" stop="20261226160000 +0000" channel="dsports.ar">
     <title>CONMEBOL Sudamericana: Boca Juniors vs. São Paulo</title>
@@ -925,13 +750,13 @@
     <category>default</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
   </programme>
+  <programme start="20261227033000 +0000" stop="20261227053000 +0000" channel="dsports.ar">
+    <title>Inglaterra vs. Argentina</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
   <programme start="20261226170000 +0000" stop="20261226173000 +0000" channel="dsports.ar">
     <title>CONMEBOL Sudamericana: Vasco Da Gama vs. Boca Juniors</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="dsports.ar">
-    <title>CONMEBOL Sudamericana: Recoleta vs. Boca Juniors</title>
     <category>Series</category>
     <category>default</category>
   </programme>
@@ -972,6 +797,11 @@
     <category>Series</category>
     <category>default</category>
   </programme>
+  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="dsports.ar">
+    <title>Messi: Especial goles 2026</title>
+    <category>Special</category>
+    <category>default</category>
+  </programme>
   <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="dsports.ar">
     <title>Especial: Enrique Macaya Márquez</title>
     <category>Special</category>
@@ -992,11 +822,6 @@
   </programme>
   <programme start="20261226153000 +0000" stop="20261226160000 +0000" channel="dsports.ar">
     <title>CONMEBOL Sudamericana: Boca Juniors vs. São Paulo</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="dsports.ar">
-    <title>CONMEBOL Sudamericana: Recoleta vs. Boca Juniors</title>
     <category>Series</category>
     <category>default</category>
   </programme>
@@ -1037,11 +862,6 @@
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
   </programme>
-  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="dsports.ar">
-    <title>Messi: Especial goles 2026</title>
-    <category>Special</category>
-    <category>default</category>
-  </programme>
   <programme start="20261227140000 +0000" stop="20261227143000 +0000" channel="dsports.ar">
     <title>100pre Messi</title>
     <category>Series</category>
@@ -1077,11 +897,6 @@
     <category>Mini-Series</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010280270001/images/IMG-52471EFF-0113-4EBC-BDF8-F7AA5290E843.jpeg" />
   </programme>
-  <programme start="20261227033000 +0000" stop="20261227053000 +0000" channel="dsports.ar">
-    <title>Inglaterra vs. Argentina</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
   <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
     <category>Series</category>
@@ -1099,6 +914,11 @@
     <category>Series</category>
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="dsports.ar">
+    <title>100pre Messi</title>
+    <category>Series</category>
+    <category>Documentary</category>
   </programme>
   <programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="dsports.ar">
     <title>100pre Messi</title>
@@ -1154,11 +974,6 @@
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
   </programme>
-  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="dsports.ar">
-    <title>100pre Messi</title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
   <programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="dsports.ar">
     <title>100pre Messi</title>
     <category>Series</category>
@@ -1170,11 +985,6 @@
     <category>Series</category>
     <category>Mini-Series</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010280270004/images/IMG-00273927-387A-44B7-B276-7D52B5EA9FBB.jpeg" />
-  </programme>
-  <programme start="20261227033000 +0000" stop="20261227053000 +0000" channel="dsports.ar">
-    <title>Inglaterra vs. Argentina</title>
-    <category>Series</category>
-    <category>Soccer</category>
   </programme>
   <programme start="20261227105500 +0000" stop="20261227130000 +0000" channel="dsports.ar">
     <title>Asisa Joventut vs. Kids&amp;Us Manresa</title>
@@ -1205,6 +1015,16 @@
     <category>Special</category>
     <category>default</category>
   </programme>
+  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="dsports.ar">
+    <title>100pre Messi</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="dsports.ar">
+    <title>100pre Messi</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
   <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
     <category>Series</category>
@@ -1234,11 +1054,6 @@
     <category>Series</category>
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="dsports.ar">
-    <title>Messi: Especial goles 2026</title>
-    <category>Special</category>
-    <category>default</category>
   </programme>
   <programme start="20261227100000 +0000" stop="20261227105500 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
@@ -1282,215 +1097,16 @@
     <category>Basketball</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010063370715/images/IMG-9854485D-6B55-4215-B182-2D008D818B5D.jpeg" />
   </programme>
-  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="dsports.ar">
-    <title>Messi: Especial goles 2026</title>
-    <category>Special</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261227150000 +0000" stop="20261227175500 +0000" channel="dsports.ar">
-    <title>La despedida de Messi</title>
-    <category>Special</category>
-    <category>default</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
-  </programme>
-  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Inglaterra vs. Argentina</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261227175500 +0000" stop="20261227200000 +0000" channel="dsports.ar">
-    <title>FIATC Girona vs. Valencia Basket</title>
-    <category>Series</category>
-    <category>Basketball</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010063370716/images/IMG-DED4E185-942B-48C9-8DEF-63C3DB2D0230.jpeg" />
-  </programme>
-  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="dsports.ar">
-    <title>Messi: Especial goles 2026</title>
-    <category>Special</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="dsports.ar">
-    <title>Simplemente Diego: El partido</title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Inglaterra vs. Argentina</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261228033000 +0000" stop="20261228060000 +0000" channel="dsports.ar">
-    <title>Grêmio vs. Palmeiras</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010046050091/images/IMG-FE0010CE-166C-47DF-BF43-1BCFC537C1E2.jpeg" />
-  </programme>
-  <programme start="20261227150000 +0000" stop="20261227175500 +0000" channel="dsports.ar">
-    <title>La despedida de Messi</title>
-    <category>Special</category>
-    <category>default</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
-  </programme>
-  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="dsports.ar">
-    <title>Simplemente Diego: El partido</title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261227210000 +0000" stop="20261227233000 +0000" channel="dsports.ar">
-    <title>Todos los goles</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="dsports.ar">
-    <title>Inter de Milán vs. Lazio</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="dsports.ar">
-    <title>Inter de Milán vs. Lazio</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
-  </programme>
-  <programme start="20261227210000 +0000" stop="20261227233000 +0000" channel="dsports.ar">
-    <title>Todos los goles</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261227150000 +0000" stop="20261227175500 +0000" channel="dsports.ar">
-    <title>La despedida de Messi</title>
-    <category>Special</category>
-    <category>default</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
-  </programme>
-  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="dsports.ar">
-    <title>Copa Mundial de la FIFA 2026: Inglaterra vs. Argentina</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261228033000 +0000" stop="20261228060000 +0000" channel="dsports.ar">
-    <title>Grêmio vs. Palmeiras</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010046050091/images/IMG-FE0010CE-166C-47DF-BF43-1BCFC537C1E2.jpeg" />
-  </programme>
-  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="dsports.ar">
-    <title>Simplemente Diego: El partido</title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="dsports.ar">
-    <title>DSPORTS Noticias</title>
-    <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="dsports.ar">
-    <title>DSPORTS Noticias</title>
-    <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="dsports.ar">
-    <title>DSPORTS Noticias</title>
-    <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261227175500 +0000" stop="20261227200000 +0000" channel="dsports.ar">
-    <title>FIATC Girona vs. Valencia Basket</title>
-    <category>Series</category>
-    <category>Basketball</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010063370716/images/IMG-DED4E185-942B-48C9-8DEF-63C3DB2D0230.jpeg" />
-  </programme>
   <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="dsports.ar">
     <title>100pre Messi</title>
     <category>Series</category>
     <category>Documentary</category>
   </programme>
-  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="dsports.ar">
-    <title>100pre Messi</title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="dsports.ar">
-    <title>Inter de Milán vs. Lazio</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="dsports.ar">
-    <title>Inter de Milán vs. Lazio</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
-  </programme>
-  <programme start="20261227210000 +0000" stop="20261227233000 +0000" channel="dsports.ar">
-    <title>Todos los goles</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261227210000 +0000" stop="20261227233000 +0000" channel="dsports.ar">
-    <title>Todos los goles</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="dsports.ar">
-    <title>Messi: Especial goles 2026</title>
-    <category>Special</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="dsports.ar">
-    <title>DSPORTS Noticias</title>
-    <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="dsports.ar">
-    <title>Simplemente Diego: El partido</title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="dsports.ar">
-    <title>Messi: Especial goles 2026</title>
-    <category>Special</category>
-    <category>default</category>
-  </programme>
   <programme start="20261227150000 +0000" stop="20261227175500 +0000" channel="dsports.ar">
     <title>La despedida de Messi</title>
     <category>Special</category>
     <category>default</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
-  </programme>
-  <programme start="20261228033000 +0000" stop="20261228060000 +0000" channel="dsports.ar">
-    <title>Grêmio vs. Palmeiras</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010046050091/images/IMG-FE0010CE-166C-47DF-BF43-1BCFC537C1E2.jpeg" />
-  </programme>
-  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="dsports.ar">
-    <title>100pre Messi</title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261227175500 +0000" stop="20261227200000 +0000" channel="dsports.ar">
-    <title>FIATC Girona vs. Valencia Basket</title>
-    <category>Series</category>
-    <category>Basketball</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010063370716/images/IMG-DED4E185-942B-48C9-8DEF-63C3DB2D0230.jpeg" />
-  </programme>
-  <programme start="20261228033000 +0000" stop="20261228060000 +0000" channel="dsports.ar">
-    <title>Grêmio vs. Palmeiras</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010046050091/images/IMG-FE0010CE-166C-47DF-BF43-1BCFC537C1E2.jpeg" />
-  </programme>
-  <programme start="20261227175500 +0000" stop="20261227200000 +0000" channel="dsports.ar">
-    <title>FIATC Girona vs. Valencia Basket</title>
-    <category>Series</category>
-    <category>Basketball</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010063370716/images/IMG-DED4E185-942B-48C9-8DEF-63C3DB2D0230.jpeg" />
   </programme>
   <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="dsports.ar">
     <title>Copa Mundial de la FIFA 2026: Inglaterra vs. Argentina</title>
@@ -1502,6 +1118,213 @@
     <category>Series</category>
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261227175500 +0000" stop="20261227200000 +0000" channel="dsports.ar">
+    <title>FIATC Girona vs. Valencia Basket</title>
+    <category>Series</category>
+    <category>Basketball</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010063370716/images/IMG-DED4E185-942B-48C9-8DEF-63C3DB2D0230.jpeg" />
+  </programme>
+  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="dsports.ar">
+    <title>Messi: Especial goles 2026</title>
+    <category>Special</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="dsports.ar">
+    <title>Simplemente Diego: El partido</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="dsports.ar">
+    <title>Copa Mundial de la FIFA 2026: Inglaterra vs. Argentina</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261228033000 +0000" stop="20261228060000 +0000" channel="dsports.ar">
+    <title>Grêmio vs. Palmeiras</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010046050091/images/IMG-FE0010CE-166C-47DF-BF43-1BCFC537C1E2.jpeg" />
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227175500 +0000" channel="dsports.ar">
+    <title>La despedida de Messi</title>
+    <category>Special</category>
+    <category>default</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="dsports.ar">
+    <title>Simplemente Diego: El partido</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227233000 +0000" channel="dsports.ar">
+    <title>Todos los goles</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="dsports.ar">
+    <title>Inter de Milán vs. Lazio</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
+  </programme>
+  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="dsports.ar">
+    <title>Messi: Especial goles 2026</title>
+    <category>Special</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="dsports.ar">
+    <title>Inter de Milán vs. Lazio</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227233000 +0000" channel="dsports.ar">
+    <title>Todos los goles</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227175500 +0000" channel="dsports.ar">
+    <title>La despedida de Messi</title>
+    <category>Special</category>
+    <category>default</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
+  </programme>
+  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="dsports.ar">
+    <title>Copa Mundial de la FIFA 2026: Inglaterra vs. Argentina</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261228033000 +0000" stop="20261228060000 +0000" channel="dsports.ar">
+    <title>Grêmio vs. Palmeiras</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010046050091/images/IMG-FE0010CE-166C-47DF-BF43-1BCFC537C1E2.jpeg" />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="dsports.ar">
+    <title>Simplemente Diego: El partido</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261227175500 +0000" stop="20261227200000 +0000" channel="dsports.ar">
+    <title>FIATC Girona vs. Valencia Basket</title>
+    <category>Series</category>
+    <category>Basketball</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010063370716/images/IMG-DED4E185-942B-48C9-8DEF-63C3DB2D0230.jpeg" />
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="dsports.ar">
+    <title>Inter de Milán vs. Lazio</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
+  </programme>
+  <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="dsports.ar">
+    <title>Inter de Milán vs. Lazio</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010059230014/images/IMG-2EEDABB1-8E45-471F-95C5-08377B52E710.jpeg" />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227233000 +0000" channel="dsports.ar">
+    <title>Todos los goles</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261227210000 +0000" stop="20261227233000 +0000" channel="dsports.ar">
+    <title>Todos los goles</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="dsports.ar">
+    <title>Messi: Especial goles 2026</title>
+    <category>Special</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="dsports.ar">
+    <title>Simplemente Diego: El partido</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="dsports.ar">
+    <title>Messi: Especial goles 2026</title>
+    <category>Special</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227175500 +0000" channel="dsports.ar">
+    <title>La despedida de Messi</title>
+    <category>Special</category>
+    <category>default</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010718830000/images/IMG-CC9DF5FB-285C-4003-9506-60969FAD9B09.jpeg" />
+  </programme>
+  <programme start="20261228033000 +0000" stop="20261228060000 +0000" channel="dsports.ar">
+    <title>Grêmio vs. Palmeiras</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010046050091/images/IMG-FE0010CE-166C-47DF-BF43-1BCFC537C1E2.jpeg" />
+  </programme>
+  <programme start="20261227175500 +0000" stop="20261227200000 +0000" channel="dsports.ar">
+    <title>FIATC Girona vs. Valencia Basket</title>
+    <category>Series</category>
+    <category>Basketball</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010063370716/images/IMG-DED4E185-942B-48C9-8DEF-63C3DB2D0230.jpeg" />
+  </programme>
+  <programme start="20261228033000 +0000" stop="20261228060000 +0000" channel="dsports.ar">
+    <title>Grêmio vs. Palmeiras</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010046050091/images/IMG-FE0010CE-166C-47DF-BF43-1BCFC537C1E2.jpeg" />
+  </programme>
+  <programme start="20261227175500 +0000" stop="20261227200000 +0000" channel="dsports.ar">
+    <title>FIATC Girona vs. Valencia Basket</title>
+    <category>Series</category>
+    <category>Basketball</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010063370716/images/IMG-DED4E185-942B-48C9-8DEF-63C3DB2D0230.jpeg" />
+  </programme>
+  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="dsports.ar">
+    <title>Copa Mundial de la FIFA 2026: Inglaterra vs. Argentina</title>
+    <category>Series</category>
+    <category>default</category>
   </programme>
   <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
@@ -1543,12 +1366,6 @@
     <category>Series</category>
     <category>Documentary</category>
   </programme>
-  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="dsports.ar">
-    <title>DSPORTS Noticias</title>
-    <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
   <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
     <category>Series</category>
@@ -1572,13 +1389,13 @@
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261228170000 +0000" stop="20261228175500 +0000" channel="dsports.ar">
-    <title>DSPORTS Noticias</title>
+  <programme start="20261228175500 +0000" stop="20261228200000 +0000" channel="dsports.ar">
+    <title>CS Marítimo vs. SC Braga</title>
     <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230777/images/IMG-B7720713-B945-4F06-98C0-0044DDC3ADC3.jpeg" />
   </programme>
-  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="dsports.ar">
+  <programme start="20261228170000 +0000" stop="20261228175500 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
     <category>Series</category>
     <category>Talk</category>
@@ -1600,10 +1417,22 @@
     <category>Series</category>
     <category>Documentary</category>
   </programme>
+  <programme start="20261228175500 +0000" stop="20261228200000 +0000" channel="dsports.ar">
+    <title>CS Marítimo vs. SC Braga</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230777/images/IMG-B7720713-B945-4F06-98C0-0044DDC3ADC3.jpeg" />
+  </programme>
   <programme start="20261228163000 +0000" stop="20261228170000 +0000" channel="dsports.ar">
     <title>Copa De Brasil: Final: Gremio vs. Palmeiras</title>
     <category>Series</category>
     <category>default</category>
+  </programme>
+  <programme start="20261228175500 +0000" stop="20261228200000 +0000" channel="dsports.ar">
+    <title>CS Marítimo vs. SC Braga</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230777/images/IMG-B7720713-B945-4F06-98C0-0044DDC3ADC3.jpeg" />
   </programme>
   <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
@@ -1675,7 +1504,7 @@
     <category>Soccer</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010442020001/images/IMG-8DD419C7-48CB-4E7B-8109-B4AACD22FF5B.jpeg" />
   </programme>
-  <programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="dsports.ar">
+  <programme start="20261228170000 +0000" stop="20261228175500 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
     <category>Series</category>
     <category>Talk</category>
@@ -1743,77 +1572,45 @@
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261228170000 +0000" stop="20261228175500 +0000" channel="dsports.ar">
+  <programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
     <category>Series</category>
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229013000 +0000" stop="20261229043000 +0000" channel="dsports.ar">
+    <title>Dieciseisavos de final: Alemania vs. Paraguay</title>
+    <category>Series</category>
+    <category>Soccer</category>
   </programme>
   <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
     <category>Series</category>
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229013000 +0000" channel="dsports.ar">
+    <title>Especial Mundial, parte 2</title>
+    <category>Series</category>
+    <category>Soccer</category>
   </programme>
   <programme start="20261228203000 +0000" stop="20261228230000 +0000" channel="dsports.ar">
     <title>Porto vs. CD Nacional</title>
     <category>Series</category>
     <category>Soccer</category>
   </programme>
-  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="dsports.ar">
+  <programme start="20261229000000 +0000" stop="20261229013000 +0000" channel="dsports.ar">
+    <title>Especial Mundial, parte 2</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
     <category>Series</category>
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
   </programme>
-  <programme start="20261228175500 +0000" stop="20261228200000 +0000" channel="dsports.ar">
-    <title>CS Marítimo vs. SC Braga</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230777/images/IMG-B7720713-B945-4F06-98C0-0044DDC3ADC3.jpeg" />
-  </programme>
-  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="dsports.ar">
-    <title>DSPORTS Noticias</title>
-    <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="dsports.ar">
-    <title>DSPORTS Noticias</title>
-    <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261228175500 +0000" stop="20261228200000 +0000" channel="dsports.ar">
-    <title>CS Marítimo vs. SC Braga</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230777/images/IMG-B7720713-B945-4F06-98C0-0044DDC3ADC3.jpeg" />
-  </programme>
-  <programme start="20261228203000 +0000" stop="20261228230000 +0000" channel="dsports.ar">
-    <title>Porto vs. CD Nacional</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261228175500 +0000" stop="20261228200000 +0000" channel="dsports.ar">
-    <title>CS Marítimo vs. SC Braga</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230777/images/IMG-B7720713-B945-4F06-98C0-0044DDC3ADC3.jpeg" />
-  </programme>
-  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="dsports.ar">
-    <title>DSPORTS Noticias</title>
-    <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261228175500 +0000" stop="20261228200000 +0000" channel="dsports.ar">
-    <title>CS Marítimo vs. SC Braga</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230777/images/IMG-B7720713-B945-4F06-98C0-0044DDC3ADC3.jpeg" />
-  </programme>
-  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="dsports.ar">
+  <programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="dsports.ar">
     <title>DSPORTS Noticias</title>
     <category>Series</category>
     <category>Talk</category>
@@ -1825,53 +1622,464 @@
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
   </programme>
-  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="dsports.ar">
-    <title>DSPORTS Noticias</title>
-    <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261228203000 +0000" stop="20261228230000 +0000" channel="dsports.ar">
-    <title>Porto vs. CD Nacional</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261228203000 +0000" stop="20261228230000 +0000" channel="dsports.ar">
-    <title>Porto vs. CD Nacional</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261227110000 +0000" stop="20261227112700 +0000" channel="dsports2.ar">
-    <title>Messi: Last Dance Barcelona 20/21</title>
-    <category>Series</category>
-    <category>Documentary</category>
-  </programme>
-  <programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="dsports2.ar">
-    <title>Benín Sub-20 vs. Argentina Sub-20</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010688750004/images/IMG-38A5CB9A-DB29-41C5-A1EE-2134354503B3.jpeg" />
-  </programme>
-  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="dsports2.ar">
-    <title>Francia vs. Marruecos</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="dsports2.ar">
+  <programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="dsports.ar">
     <title>Supercopa de Italia: Inter vs. Lazio</title>
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225143000 +0000" channel="dsports2.ar">
-    <title>Grêmio vs. Palmeiras</title>
+  <programme start="20261229013000 +0000" stop="20261229043000 +0000" channel="dsports.ar">
+    <title>Dieciseisavos de final: Alemania vs. Paraguay</title>
     <category>Series</category>
     <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010046050091/images/IMG-FE0010CE-166C-47DF-BF43-1BCFC537C1E2.jpeg" />
   </programme>
-  <programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="dsports2.ar">
-    <title>Agostina Hein</title>
+  <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228230000 +0000" channel="dsports.ar">
+    <title>Porto vs. CD Nacional</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="dsports.ar">
+    <title>Supercopa de Italia: Inter vs. Lazio</title>
     <category>Series</category>
     <category>default</category>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229013000 +0000" channel="dsports.ar">
+    <title>Especial Mundial, parte 2</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228175500 +0000" stop="20261228200000 +0000" channel="dsports.ar">
+    <title>CS Marítimo vs. SC Braga</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230777/images/IMG-B7720713-B945-4F06-98C0-0044DDC3ADC3.jpeg" />
+  </programme>
+  <programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229013000 +0000" stop="20261229043000 +0000" channel="dsports.ar">
+    <title>Dieciseisavos de final: Alemania vs. Paraguay</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228230000 +0000" channel="dsports.ar">
+    <title>Porto vs. CD Nacional</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229013000 +0000" channel="dsports.ar">
+    <title>Especial Mundial, parte 2</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229013000 +0000" stop="20261229043000 +0000" channel="dsports.ar">
+    <title>Dieciseisavos de final: Alemania vs. Paraguay</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="dsports.ar">
+    <title>Supercopa de Italia: Inter vs. Lazio</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228230000 +0000" channel="dsports.ar">
+    <title>Porto vs. CD Nacional</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="dsports.ar">
+    <title>Supercopa de Italia: Inter vs. Lazio</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="dsports.ar">
+    <title>Supercopa de Italia: Inter vs. Lazio</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="dsports.ar">
+    <title>Simplemente Diego: El Salvador</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="dsports.ar">
+    <title>Real Madrid vs. Barcelona</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="dsports.ar">
+    <title>Copa Mundial de la FIFA 2026: Portugal vs. Croacia</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="dsports.ar">
+    <title>Atlético de Madrid vs. Real Madrid</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010026812724/images/IMG-0B8C1E62-4EE4-4D25-8507-14B20FD5B710.jpeg" />
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="dsports.ar">
+    <title>Simplemente Diego: El Salvador</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="dsports.ar">
+    <title>Copa Mundial de la FIFA 2026: Portugal vs. Croacia</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="dsports.ar">
+    <title>Real Madrid vs. Barcelona</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229140000 +0000" stop="20261229163000 +0000" channel="dsports.ar">
+    <title>Atlético Mineiro vs. Boca Juniors</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010017601213/images/IMG-B84AF3F5-C7D6-49E5-8C73-A0D0F21FAA0E.jpeg" />
+  </programme>
+  <programme start="20261229140000 +0000" stop="20261229163000 +0000" channel="dsports.ar">
+    <title>Atlético Mineiro vs. Boca Juniors</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010017601213/images/IMG-B84AF3F5-C7D6-49E5-8C73-A0D0F21FAA0E.jpeg" />
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="dsports.ar">
+    <title>Simplemente Diego: El Salvador</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="dsports.ar">
+    <title>Atlético de Madrid vs. Real Madrid</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010026812724/images/IMG-0B8C1E62-4EE4-4D25-8507-14B20FD5B710.jpeg" />
+  </programme>
+  <programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="dsports.ar">
+    <title>Cristiano vs. Messi, temporada 7</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="dsports.ar">
+    <title>Real Madrid vs. Barcelona</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229140000 +0000" stop="20261229163000 +0000" channel="dsports.ar">
+    <title>Atlético Mineiro vs. Boca Juniors</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010017601213/images/IMG-B84AF3F5-C7D6-49E5-8C73-A0D0F21FAA0E.jpeg" />
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="dsports.ar">
+    <title>Simplemente Diego: El Salvador</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="dsports.ar">
+    <title>Cristiano vs. Messi, temporada 7</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="dsports.ar">
+    <title>Supercopa de Italia: Inter vs. Lazio</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="dsports.ar">
+    <title>Atlético de Madrid vs. Real Madrid</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010026812724/images/IMG-0B8C1E62-4EE4-4D25-8507-14B20FD5B710.jpeg" />
+  </programme>
+  <programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="dsports.ar">
+    <title>Copa Mundial de la FIFA 2026: Portugal vs. Croacia</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="dsports.ar">
+    <title>Real Madrid vs. Barcelona</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229200000 +0000" channel="dsports.ar">
+    <title>Atlético de Madrid vs. Real Madrid</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010026812724/images/IMG-0B8C1E62-4EE4-4D25-8507-14B20FD5B710.jpeg" />
+  </programme>
+  <programme start="20261229140000 +0000" stop="20261229163000 +0000" channel="dsports.ar">
+    <title>Atlético Mineiro vs. Boca Juniors</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010017601213/images/IMG-B84AF3F5-C7D6-49E5-8C73-A0D0F21FAA0E.jpeg" />
+  </programme>
+  <programme start="20261229203000 +0000" stop="20261229230000 +0000" channel="dsports.ar">
+    <title>Benfica vs. Sporting Club de Portugal</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230776/images/IMG-BDE5E8A0-5460-4F3F-A6A5-64B05DDB186B.jpeg" />
+  </programme>
+  <programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="dsports.ar">
+    <title>Cristiano vs. Messi, temporada 7</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="dsports.ar">
+    <title>Copa Mundial de la FIFA 2026: Portugal vs. Croacia</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="dsports.ar">
+    <title>Supercopa de Italia: Inter vs. Lazio</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="dsports.ar">
+    <title>Cristiano vs. Messi, temporada 7</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="dsports.ar">
+    <title>Supercopa de Italia: Inter vs. Lazio</title>
+    <category>Series</category>
+    <category>default</category>
+  </programme>
+  <programme start="20261229203000 +0000" stop="20261229230000 +0000" channel="dsports.ar">
+    <title>Benfica vs. Sporting Club de Portugal</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230776/images/IMG-BDE5E8A0-5460-4F3F-A6A5-64B05DDB186B.jpeg" />
+  </programme>
+  <programme start="20261229203000 +0000" stop="20261229230000 +0000" channel="dsports.ar">
+    <title>Benfica vs. Sporting Club de Portugal</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230776/images/IMG-BDE5E8A0-5460-4F3F-A6A5-64B05DDB186B.jpeg" />
+  </programme>
+  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229203000 +0000" stop="20261229230000 +0000" channel="dsports.ar">
+    <title>Benfica vs. Sporting Club de Portugal</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230776/images/IMG-BDE5E8A0-5460-4F3F-A6A5-64B05DDB186B.jpeg" />
+  </programme>
+  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="dsports.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229182700 +0000" channel="dsports2.ar">
+    <title>Simplemente Diego: El partido</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="dsports2.ar">
+    <title>DSPORTS Noticias</title>
+    <category>Series</category>
+    <category>Talk</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
   </programme>
   <programme start="20261227112700 +0000" stop="20261227133000 +0000" channel="dsports2.ar">
     <title>X Torneo Internacional U-12, Fase de Grupos: Equipos por anunciar</title>
@@ -1895,34 +2103,8 @@
     <category>Soccer</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010336400000/images/IMG-FBE7B3C0-B9A5-43AF-AF69-3825E895D968.jpeg" />
   </programme>
-  <programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="dsports2.ar">
-    <title>CONMEBOL Sudamericana: Boca Juniors vs. Vasco Da Gama</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
   <programme start="20261226200000 +0000" stop="20261226203000 +0000" channel="dsports2.ar">
     <title>Anuario 2026</title>
-    <category>Series</category>
-    <category>Talk</category>
-  </programme>
-  <programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="dsports2.ar">
-    <title>Supercopa de Italia: Inter vs. Lazio</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="dsports2.ar">
-    <title>Messi: Especial goles 2026</title>
-    <category>Special</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225203000 +0000" stop="20261225230000 +0000" channel="dsports2.ar">
-    <title>Atlético Mineiro vs. Boca Juniors</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010017601213/images/IMG-B84AF3F5-C7D6-49E5-8C73-A0D0F21FAA0E.jpeg" />
-  </programme>
-  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="dsports2.ar">
-    <title>Polideportivo</title>
     <category>Series</category>
     <category>Talk</category>
   </programme>
@@ -1931,6 +2113,22 @@
     <category>Series</category>
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227112700 +0000" channel="dsports2.ar">
+    <title>Messi: Last Dance Barcelona 20/21</title>
+    <category>Series</category>
+    <category>Documentary</category>
+  </programme>
+  <programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="dsports2.ar">
+    <title>Benín Sub-20 vs. Argentina Sub-20</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010688750004/images/IMG-38A5CB9A-DB29-41C5-A1EE-2134354503B3.jpeg" />
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="dsports2.ar">
+    <title>Francia vs. Marruecos</title>
+    <category>Series</category>
+    <category>Soccer</category>
   </programme>
   <programme start="20261226223000 +0000" stop="20261226230000 +0000" channel="dsports2.ar">
     <title>Fútbol Portugués Primeira Liga</title>
@@ -1942,17 +2140,6 @@
     <title>Lo mejor de Dsports Fight: Anuario</title>
     <category>Special</category>
     <category>default</category>
-  </programme>
-  <programme start="20261226023000 +0000" stop="20261226044500 +0000" channel="dsports2.ar">
-    <title>Power Slap 24: Las Vegas</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226023000 +0000" channel="dsports2.ar">
-    <title>Especial: Copa Brasil 2026</title>
-    <category>Special</category>
-    <category>default</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010721930000/images/IMG-17A9A29A-D7FF-4656-AB11-160E954E689E.jpeg" />
   </programme>
   <programme start="20261226203000 +0000" stop="20261226223000 +0000" channel="dsports2.ar">
     <title>Boca Juniors vs. O'Higgins</title>
@@ -1987,11 +2174,6 @@
     <category>Soccer</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010708020052/images/IMG-31C13F52-FB22-435B-B4DD-5F95104E5F8F.jpeg" />
   </programme>
-  <programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="dsports2.ar">
-    <title>CONMEBOL Sudamericana: Vasco Da Gama vs. Boca Juniors</title>
-    <category>Series</category>
-    <category>default</category>
-  </programme>
   <programme start="20261226120000 +0000" stop="20261226140000 +0000" channel="dsports2.ar">
     <title>Ceremonia de clausura</title>
     <category>Series</category>
@@ -2002,65 +2184,28 @@
     <category>Series</category>
     <category>Talk</category>
   </programme>
-  <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="dsports2.ar">
-    <title>Argentina Sub-17 vs. Marruecos Sub-17</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="dsports2.ar">
-    <title>Copa Davis Final 8</title>
-    <category>Series</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010471460000/images/IMG-61397A3C-C983-407A-BC8B-DAA2EF6E2662.jpeg" />
-  </programme>
   <programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="dsports2.ar">
     <title>Messi: Especial goles 2026</title>
     <category>Special</category>
     <category>default</category>
   </programme>
-  <programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="dsports2.ar">
-    <title>Polideportivo</title>
-    <category>Series</category>
-    <category>Talk</category>
+  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="dsports2.ar">
+    <title>Messi: Especial goles 2026</title>
+    <category>Special</category>
+    <category>default</category>
   </programme>
   <programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="dsports2.ar">
     <title>Copa De Brasil: Final: Gremio vs. Palmeiras</title>
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261226044500 +0000" stop="20261226050000 +0000" channel="dsports2.ar">
-    <title>Etta Eyong</title>
+  <programme start="20261227203000 +0000" stop="20261227223000 +0000" channel="dsports2.ar">
+    <title>O'Higgins vs. Boca Juniors</title>
     <category>Series</category>
     <category>Soccer</category>
-  </programme>
-  <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="dsports2.ar">
-    <title>Agostina Hein</title>
-    <category>Series</category>
-    <category>default</category>
   </programme>
   <programme start="20261227180000 +0000" stop="20261227200000 +0000" channel="dsports2.ar">
     <title>X Torneo Internacional U-12, Fase de Grupos: Equipos por anunciar</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226110000 +0000" channel="dsports2.ar">
-    <title>Real Madrid vs. Barcelona</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226053000 +0000" stop="20261226073000 +0000" channel="dsports2.ar">
-    <title>Barcelona vs. Real Sociedad de Fútbol</title>
-    <category>Series</category>
-    <category>Soccer</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010026812830/images/IMG-646B2A6D-8BE7-495E-8BE1-1C6972506B89.jpeg" />
-  </programme>
-  <programme start="20261226073000 +0000" stop="20261226090000 +0000" channel="dsports2.ar">
-    <title>DSPORTS</title>
-    <category>Talk</category>
-    <category>default</category>
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225170000 +0000" channel="dsports2.ar">
-    <title>España vs. Bélgica</title>
     <category>Series</category>
     <category>Soccer</category>
   </programme>
@@ -2069,11 +2214,10 @@
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  <programme start="20261229040000 +0000" stop="20261229053000 +0000" channel="dsports2.ar">
+    <title>Especial Mundial, parte 2</title>
+    <category>Series</category>
+    <category>Soccer</category>
   </programme>
   <programme start="20261228133000 +0000" stop="20261228140000 +0000" channel="dsports2.ar">
     <title>Messi: Especial goles 2026</title>
@@ -2085,25 +2229,43 @@
     <category>Series</category>
     <category>Soccer</category>
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225172500 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  <programme start="20261229073000 +0000" stop="20261229090000 +0000" channel="dsports2.ar">
+    <title>Especial Mundial, parte 2</title>
+    <category>Series</category>
+    <category>Soccer</category>
   </programme>
   <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="dsports2.ar">
     <title>Polideportivo</title>
     <category>Series</category>
     <category>Talk</category>
   </programme>
+  <programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="dsports2.ar">
+    <title>Inglaterra vs. Argentina</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229182700 +0000" stop="20261229203000 +0000" channel="dsports2.ar">
+    <title>X Torneo Internacional Sub-12: Semifinales, tercer puesto y final</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229123000 +0000" stop="20261229150000 +0000" channel="dsports2.ar">
+    <title>Todos los goles</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="dsports2.ar">
+    <title>Anuario 2026</title>
+    <category>Series</category>
+    <category>Talk</category>
+  </programme>
   <programme start="20261228060000 +0000" stop="20261228090000 +0000" channel="dsports2.ar">
     <title>Final: España vs. Argentina</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229105700 +0000" stop="20261229123000 +0000" channel="dsports2.ar">
+    <title>X Torneo Internacional Sub-12: Semifinales, tercer puesto y final</title>
     <category>Series</category>
     <category>Soccer</category>
   </programme>
@@ -2113,11 +2275,10 @@
     <category>Soccer</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010688750013/images/IMG-280895F6-6AF2-47D3-B354-72B471EFD70B.jpeg" />
   </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
+  <programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="dsports2.ar">
+    <title>Messi: Especial goles 2026</title>
     <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+    <category>default</category>
   </programme>
   <programme start="20261228203000 +0000" stop="20261228223000 +0000" channel="dsports2.ar">
     <title>Boca Juniors vs. Recoleta FC</title>
@@ -2130,11 +2291,10 @@
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261225172500 +0000" stop="20261225193000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="dsports2.ar">
+    <title>Porto vs. CD Nacional</title>
+    <category>Series</category>
+    <category>Soccer</category>
   </programme>
   <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="dsports2.ar">
     <title>Especial: Enrique Macaya Márquez</title>
@@ -2148,16 +2308,26 @@
     <category>Mini-Series</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010280270004/images/IMG-00273927-387A-44B7-B276-7D52B5EA9FBB.jpeg" />
   </programme>
+  <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="dsports2.ar">
+    <title>Argentina Sub-17 vs. Nueva Zelanda Sub-17</title>
+    <category>Series</category>
+    <category>Soccer</category>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="dsports2.ar">
+    <title>DSPORTS Básquet</title>
+    <category>Talk</category>
+    <category>Basketball</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010280670000/images/IMG-E7A66A76-515D-46C2-9118-348D90CD98F5.jpeg" />
+  </programme>
   <programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="dsports2.ar">
     <title>Agostina Hein</title>
     <category>Series</category>
     <category>default</category>
   </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  <programme start="20261229203000 +0000" stop="20261229223000 +0000" channel="dsports2.ar">
+    <title>Recoleta FC vs. Boca Juniors</title>
+    <category>Series</category>
+    <category>Soccer</category>
   </programme>
   <programme start="20261228013000 +0000" stop="20261228023000 +0000" channel="dsports2.ar">
     <title>DSPORTS Noticias</title>
@@ -2165,22 +2335,16 @@
     <category>Talk</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225172500 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  <programme start="20261229090000 +0000" stop="20261229105700 +0000" channel="dsports2.ar">
+    <title>Real Madrid vs. Barcelona</title>
+    <category>Series</category>
+    <category>Soccer</category>
   </programme>
-  <programme start="20261225172500 +0000" stop="20261225193000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="dsports2.ar">
-    <title>Messi: Especial goles 2026</title>
-    <category>Special</category>
-    <category>default</category>
+  <programme start="20261229053000 +0000" stop="20261229073000 +0000" channel="dsports2.ar">
+    <title>CS Marítimo vs. SC Braga</title>
+    <category>Series</category>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010036230777/images/IMG-B7720713-B945-4F06-98C0-0044DDC3ADC3.jpeg" />
   </programme>
   <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="dsports2.ar">
     <title>Francia vs. España</title>
@@ -2191,18 +2355,6 @@
     <title>Copa De Brasil: Final: Gremio vs. Palmeiras</title>
     <category>Series</category>
     <category>default</category>
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228193000 +0000" stop="20261228203000 +0000" channel="dsports2.ar">
     <title>Especial: Enrique Macaya Márquez</title>
@@ -2215,28 +2367,11 @@
     <category>Series</category>
     <category>Soccer</category>
   </programme>
-  <programme start="20261227203000 +0000" stop="20261227223000 +0000" channel="dsports2.ar">
-    <title>O'Higgins vs. Boca Juniors</title>
-    <category>Series</category>
-    <category>Soccer</category>
-  </programme>
   <programme start="20261227223000 +0000" stop="20261227230000 +0000" channel="dsports2.ar">
     <title>LaLiga Highlights</title>
     <category>Series</category>
     <category>Soccer</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010038290000/images/IMG-9D543EF8-8136-419E-BA7B-6FCCE9766C67.jpeg" />
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225150000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="dsports2.ar">
     <title>Ferro vs. San Lorenzo</title>
@@ -2244,65 +2379,29 @@
     <category>Basketball</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010009100317/images/IMG-0A42837E-AD6A-48C3-B6F3-521DB41DCF43.jpeg" />
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
   <programme start="20261228170000 +0000" stop="20261228172700 +0000" channel="dsports2.ar">
     <title>Messi: Last Dance Barcelona 20/21</title>
     <category>Series</category>
     <category>Documentary</category>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="dsports2.ar">
-    <title>DSPORTS Noticias</title>
+  <programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="dsports2.ar">
+    <title>100pre Messi</title>
     <category>Series</category>
-    <category>Talk</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010259120000/images/IMG-D89D9D41-D3A2-4833-B93A-74E926EABFC2.jpeg" />
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225210000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225210000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225150000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="dsports_motors.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+    <category>Mini-Series</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010280270001/images/IMG-52471EFF-0113-4EBC-BDF8-F7AA5290E843.jpeg" />
   </programme>
   <programme start="20261228112700 +0000" stop="20261228133000 +0000" channel="dsports2.ar">
     <title>X Torneo Internacional U-12, Fase de Grupos: Equipos por anunciar</title>
     <category>Series</category>
     <category>Soccer</category>
   </programme>
-  <programme start="20261228060000 +0000" stop="20261228090000 +0000" channel="dsports_motors.ar">
+  <programme start="20261229180000 +0000" stop="20261229210000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225150000 +0000" channel="1615">
+  <programme start="20261228060000 +0000" stop="20261228090000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2314,7 +2413,25 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
+  <programme start="20261229120000 +0000" stop="20261229150000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
   <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229210000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2326,7 +2443,7 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="1615">
+  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2357,6 +2474,12 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228120000 +0000" stop="20261228150000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229030000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2404,7 +2527,19 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
+  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
   <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2440,12 +2575,6 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225180000 +0000" channel="1615">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
   <programme start="20261228030000 +0000" stop="20261228060000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
@@ -2459,6 +2588,24 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228210000 +0000" stop="20261229000000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261229150000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229060000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2488,7 +2635,19 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
+  <programme start="20261229000000 +0000" stop="20261229030000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
   <programme start="20261228180000 +0000" stop="20261228210000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2512,13 +2671,13 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="dsports_motors.ar">
+  <programme start="20261229030000 +0000" stop="20261229060000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="1615">
+  <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2555,6 +2714,18 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228030000 +0000" stop="20261228060000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261230000000 +0000" channel="dsports_motors.ar">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261230000000 +0000" channel="dsports_motors.ar">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2584,24 +2755,6 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="1615">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="1615">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="1615">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
   <programme start="20261228090000 +0000" stop="20261228120000 +0000" channel="1615">
     <title>DSPORTS</title>
     <category>Sports</category>
@@ -2609,6 +2762,12 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="1615">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229030000 +0000" channel="1615">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2626,6 +2785,12 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
+  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="1615">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
   <programme start="20261227090000 +0000" stop="20261227120000 +0000" channel="1615">
     <title>DSPORTS</title>
     <category>Sports</category>
@@ -2633,12 +2798,6 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261227060000 +0000" stop="20261227090000 +0000" channel="1615">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="1615">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2663,6 +2822,12 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228120000 +0000" stop="20261228150000 +0000" channel="1615">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229060000 +0000" channel="1615">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2704,13 +2869,13 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225150000 +0000" channel="1616">
+  <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="1616">
+  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="1615">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2728,31 +2893,7 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225150000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
   <programme start="20261227090000 +0000" stop="20261227120000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2765,24 +2906,6 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261226180000 +0000" stop="20261226210000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2812,7 +2935,7 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="1616">
+  <programme start="20261229210000 +0000" stop="20261230000000 +0000" channel="1615">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2824,25 +2947,19 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225180000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225180000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="1616">
+  <programme start="20261229180000 +0000" stop="20261229210000 +0000" channel="1615">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261227000000 +0000" stop="20261227030000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261229150000 +0000" channel="1615">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2878,19 +2995,13 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="1616">
+  <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261226120000 +0000" stop="20261226150000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2903,6 +3014,12 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="1615">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2926,12 +3043,6 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
   <programme start="20261227060000 +0000" stop="20261227090000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
@@ -2939,12 +3050,6 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261227210000 +0000" stop="20261228000000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227120000 +0000" stop="20261227150000 +0000" channel="1617">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2968,13 +3073,7 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225150000 +0000" channel="1617">
+  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -2986,13 +3085,13 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261227150000 +0000" stop="20261227180000 +0000" channel="1617">
+  <programme start="20261229210000 +0000" stop="20261230000000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="1617">
+  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3010,12 +3109,6 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="1617">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
   <programme start="20261228150000 +0000" stop="20261228180000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
@@ -3028,19 +3121,19 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="1617">
+  <programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229060000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="1617">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="1617">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3064,7 +3157,37 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
+  <programme start="20261229120000 +0000" stop="20261229150000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229030000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229030000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
   <programme start="20261228210000 +0000" stop="20261229000000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261229150000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3076,7 +3199,19 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
+  <programme start="20261229180000 +0000" stop="20261229210000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
   <programme start="20261228090000 +0000" stop="20261228120000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261230000000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3088,7 +3223,13 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="1617">
+  <programme start="20261229180000 +0000" stop="20261229210000 +0000" channel="1616">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229060000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3106,25 +3247,7 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
   <programme start="20261228120000 +0000" stop="20261228150000 +0000" channel="1616">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="1617">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="1617">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3136,19 +3259,13 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="1617">
+  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261227210000 +0000" stop="20261228000000 +0000" channel="1617">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225180000 +0000" channel="1617">
+  <programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="1616">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3166,19 +3283,55 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
+  <programme start="20261229210000 +0000" stop="20261230000000 +0000" channel="1617">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261227150000 +0000" channel="1617">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
   <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="1618">
+  <programme start="20261229030000 +0000" stop="20261229060000 +0000" channel="1617">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229210000 +0000" channel="1617">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="1617">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227180000 +0000" channel="1617">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227030000 +0000" stop="20261227060000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3190,19 +3343,19 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="1618">
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="1617">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="1618">
+  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="1617">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225150000 +0000" channel="1618">
+  <programme start="20261227030000 +0000" stop="20261227060000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3214,7 +3367,25 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
+  <programme start="20261229120000 +0000" stop="20261229150000 +0000" channel="1617">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
   <programme start="20261227000000 +0000" stop="20261227030000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229030000 +0000" channel="1617">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227090000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3226,25 +3397,19 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="1618">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
   <programme start="20261228030000 +0000" stop="20261228060000 +0000" channel="1617">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="1618">
+  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="1617">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="1618">
+  <programme start="20261227060000 +0000" stop="20261227090000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3286,7 +3451,7 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225180000 +0000" channel="1618">
+  <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="1617">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3298,49 +3463,7 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="1618">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225180000 +0000" channel="1618">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="1618">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="1618">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="1618">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
   <programme start="20261228120000 +0000" stop="20261228150000 +0000" channel="1617">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225150000 +0000" channel="1618">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3352,19 +3475,43 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
+  <programme start="20261227210000 +0000" stop="20261228000000 +0000" channel="1617">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
   <programme start="20261226120000 +0000" stop="20261226150000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="1618">
+  <programme start="20261229000000 +0000" stop="20261229030000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229030000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261229150000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3388,6 +3535,12 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
+  <programme start="20261229030000 +0000" stop="20261229060000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
   <programme start="20261227090000 +0000" stop="20261227120000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
@@ -3395,6 +3548,12 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261227090000 +0000" stop="20261227120000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3406,13 +3565,19 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261227030000 +0000" stop="20261227060000 +0000" channel="1618">
+  <programme start="20261229120000 +0000" stop="20261229150000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228060000 +0000" stop="20261228090000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3430,19 +3595,31 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261227030000 +0000" stop="20261227060000 +0000" channel="1618">
+  <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261227060000 +0000" stop="20261227090000 +0000" channel="1618">
+  <programme start="20261229210000 +0000" stop="20261230000000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229180000 +0000" stop="20261229210000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228150000 +0000" stop="20261228180000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3455,12 +3632,6 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="1618">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227060000 +0000" stop="20261227090000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3479,6 +3650,12 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228120000 +0000" stop="20261228150000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3497,6 +3674,12 @@
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
   <programme start="20261228120000 +0000" stop="20261228150000 +0000" channel="1618">
+    <title>DSPORTS</title>
+    <category>Sports</category>
+    <category>Special</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229060000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
@@ -3544,169 +3727,13 @@
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226210000 +0000" channel="dsports_plus.ar">
+  <programme start="20261229180000 +0000" stop="20261229210000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
   </programme>
-  <programme start="20261226210000 +0000" stop="20261227000000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227000000 +0000" stop="20261227030000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227090000 +0000" stop="20261227120000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227030000 +0000" stop="20261227060000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226120000 +0000" stop="20261226150000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227060000 +0000" stop="20261227090000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225180000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226090000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227120000 +0000" stop="20261227150000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226030000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225150000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226060000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261226090000 +0000" stop="20261226120000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261228060000 +0000" stop="20261228090000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261228150000 +0000" stop="20261228180000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261228210000 +0000" stop="20261229000000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227210000 +0000" stop="20261228000000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261228090000 +0000" stop="20261228120000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261228120000 +0000" stop="20261228150000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261228180000 +0000" stop="20261228210000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261227150000 +0000" stop="20261227180000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261228030000 +0000" stop="20261228060000 +0000" channel="dsports_plus.ar">
-    <title>DSPORTS</title>
-    <category>Sports</category>
-    <category>Special</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010151230000/images/IMG-89FBFC95-D0F3-43D1-BCF1-E81CB66DA201.jpeg" />
-  </programme>
-  <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="dsports_plus.ar">
+  <programme start="20261229210000 +0000" stop="20261230000000 +0000" channel="1618">
     <title>DSPORTS</title>
     <category>Sports</category>
     <category>Special</category>
